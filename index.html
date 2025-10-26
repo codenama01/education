@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>آموزشگاه آنلاین</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+    <style>
+        :where([class^="ri-"])::before {
+            content: "\f3c2";
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3B82F6',
+                        secondary: '#10B981'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        'full': '9999px',
+                        'button': '8px'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Header -->
+    <header class="fixed top-0 w-full bg-primary z-50 shadow-lg">
+        <div class="flex items-center justify-between px-4 py-3">
+            <div class="w-8 h-8 flex items-center justify-center cursor-pointer">
+                <i class="ri-menu-line text-white text-xl"></i>
+            </div>
+            <div class="flex items-center">
+                <span class="text-white text-lg font-bold">آموزشگاه آنلاین</span>
+            </div>
+            <div class="font-['Pacifico'] text-white text-lg cursor-pointer">logo</div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="pt-16 pb-20">
+        <!-- Hero Banner -->
+        <section class="relative h-48 overflow-hidden">
+            <img src="https://readdy.ai/api/search-image?query=Modern%20classroom%20with%20students%20learning%2C%20bright%20educational%20environment%2C%20diverse%20students%20studying%20together%2C%20contemporary%20school%20interior%2C%20natural%20lighting%2C%20inspiring%20learning%20atmosphere&width=375&height=192&seq=hero-banner&orientation=landscape" 
+                 alt="آموزش باکیفیت" 
+                 class="w-full h-full object-cover object-top">
+            <div class="absolute inset-0 bg-black bg-opacity-40 flex flex-col justify-center items-center text-center px-6">
+                <h1 class="text-white text-xl font-bold mb-2">آینده‌ای روشن با آموزش باکیفیت</h1>
+                <p class="text-white text-sm mb-4 opacity-90">بهترین دوره‌های آموزشی را با ما تجربه کنید</p>
+                <button class="bg-secondary text-white px-6 py-2 !rounded-button font-medium cursor-pointer">ثبت‌نام کنید</button>
+            </div>
+        </section>
+
+        <!-- Course Categories -->
+        <section class="px-4 py-6">
+            <h2 class="text-lg font-bold text-gray-800 mb-4">دسته‌بندی دوره‌ها</h2>
+            <div class="grid grid-cols-2 gap-4">
+                <div class="bg-white rounded-lg p-4 shadow-sm cursor-pointer hover:shadow-md transition-shadow">
+                    <div class="w-16 h-16 mx-auto mb-3 overflow-hidden rounded-lg">
+                        <img src="https://readdy.ai/api/search-image?query=icon%2C%203D%20cartoon%20English%20language%20book%20and%20letters%2C%20vibrant%20colors%20with%20soft%20gradients%2C%20minimalist%20design%2C%20smooth%20rounded%20shapes%2C%20subtle%20shading%2C%20no%20outlines%2C%20centered%20composition%2C%20isolated%20on%20white%20background%2C%20playful%20and%20friendly%20aesthetic%2C%20isometric%20perspective%2C%20high%20detail%20quality%2C%20clean%20and%20modern%20look%2C%20single%20object%20focus%2C%20the%20icon%20should%20take%20up%2070%25%20of%20the%20frame&width=64&height=64&seq=english-icon&orientation=squarish" 
+                             alt="زبان انگلیسی" 
+                             class="w-full h-full object-cover">
+                    </div>
+                    <p class="text-center text-sm font-medium text-gray-700 whitespace-nowrap overflow-hidden text-ellipsis">زبان انگلیسی</p>
+                </div>
+                <div class="bg-white rounded-lg p-4 shadow-sm cursor-pointer hover:shadow-md transition-shadow">
+                    <div class="w-16 h-16 mx-auto mb-3 overflow-hidden rounded-lg">
+                        <img src="https://readdy.ai/api/search-image?query=icon%2C%203D%20cartoon%20computer%20and%20laptop%2C%20vibrant%20colors%20with%20soft%20gradients%2C%20minimalist%20design%2C%20smooth%20rounded%20shapes%2C%20subtle%20shading%2C%20no%20outlines%2C%20centered%20composition%2C%20isolated%20on%20white%20background%2C%20playful%20and%20friendly%20aesthetic%2C%20isometric%20perspective%2C%20high%20detail%20quality%2C%20clean%20and%20modern%20look%2C%20single%20object%20focus%2C%20the%20icon%20should%20take%20up%2070%25%20of%20the%20frame&width=64&height=64&seq=computer-icon&orientation=squarish" 
+                             alt="کامپیوتر" 
+                             class="w-full h-full object-cover">
+                    </div>
+                    <p class="text-center text-sm font-medium text-gray-700 whitespace-nowrap overflow-hidden text-ellipsis">کامپیوتر</p>
+                </div>
+                <div class="bg-white rounded-lg p-4 shadow-sm cursor-pointer hover:shadow-md transition-shadow">
+                    <div class="w-16 h-16 mx-auto mb-3 overflow-hidden rounded-lg">
+                        <img src="https://readdy.ai/api/search-image?query=icon%2C%203D%20cartoon%20art%20palette%20and%20paintbrush%2C%20vibrant%20colors%20with%20soft%20gradients%2C%20minimalist%20design%2C%20smooth%20rounded%20shapes%2C%20subtle%20shading%2C%20no%20outlines%2C%20centered%20composition%2C%20isolated%20on%20white%20background%2C%20playful%20and%20friendly%20aesthetic%2C%20isometric%20perspective%2C%20high%20detail%20quality%2C%20clean%20and%20modern%20look%2C%20single%20object%20focus%2C%20the%20icon%20should%20take%20up%2070%25%20of%20the%20frame&width=64&height=64&seq=art-icon&orientation=squarish" 
+                             alt="هنر" 
+                             class="w-full h-full object-cover">
+                    </div>
+                    <p class="text-center text-sm font-medium text-gray-700 whitespace-nowrap overflow-hidden text-ellipsis">هنر</p>
+                </div>
+                <div class="bg-white rounded-lg p-4 shadow-sm cursor-pointer hover:shadow-md transition-shadow">
+                    <div class="w-16 h-16 mx-auto mb-3 overflow-hidden rounded-lg">
+                        <img src="https://readdy.ai/api/search-image?query=icon%2C%203D%20cartoon%20science%20laboratory%20equipment%20and%20molecules%2C%20vibrant%20colors%20with%20soft%20gradients%2C%20minimalist%20design%2C%20smooth%20rounded%20shapes%2C%20subtle%20shading%2C%20no%20outlines%2C%20centered%20composition%2C%20isolated%20on%20white%20background%2C%20playful%20and%20friendly%20aesthetic%2C%20isometric%20perspective%2C%20high%20detail%20quality%2C%20clean%20and%20modern%20look%2C%20single%20object%20focus%2C%20the%20icon%20should%20take%20up%2070%25%20of%20the%20frame&width=64&height=64&seq=science-icon&orientation=squarish" 
+                             alt="علوم" 
+                             class="w-full h-full object-cover">
+                    </div>
+                    <p class="text-center text-sm font-medium text-gray-700 whitespace-nowrap overflow-hidden text-ellipsis">علوم</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Popular Courses -->
+        <section class="py-6">
+            <div class="px-4 mb-4">
+                <h2 class="text-lg font-bold text-gray-800">دوره‌های محبوب</h2>
+            </div>
+            <div class="overflow-x-auto">
+                <div class="flex gap-4 px-4">
+                    <div class="bg-white rounded-lg shadow-sm min-w-[280px] cursor-pointer">
+                        <div class="h-32 overflow-hidden rounded-t-lg">
+                            <img src="https://readdy.ai/api/search-image?query=Modern%20online%20learning%20setup%20with%20laptop%20and%20books%2C%20educational%20workspace%2C%20bright%20and%20clean%20study%20environment%2C%20professional%20course%20materials%2C%20inspiring%20learning%20atmosphere%2C%20contemporary%20educational%20tools&width=280&height=128&seq=course1&orientation=landscape" 
+                                 alt="دوره آموزشی" 
+                                 class="w-full h-full object-cover object-top">
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-semibold text-gray-800 mb-2">آموزش جامع زبان انگلیسی</h3>
+                            <p class="text-sm text-gray-600 mb-2">استاد محمد رضایی</p>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center">
+                                    <div class="w-4 h-4 flex items-center justify-center">
+                                        <i class="ri-star-fill text-yellow-400 text-sm"></i>
+                                    </div>
+                                    <span class="text-sm text-gray-600 mr-1">4.8</span>
+                                </div>
+                                <span class="text-primary font-bold">۲۵۰,۰۰۰ تومان</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-sm min-w-[280px] cursor-pointer">
+                        <div class="h-32 overflow-hidden rounded-t-lg">
+                            <img src="https://readdy.ai/api/search-image?query=Programming%20and%20coding%20workspace%20with%20computer%20screen%20showing%20code%2C%20modern%20development%20environment%2C%20clean%20desk%20setup%2C%20professional%20programming%20tools%2C%20inspiring%20tech%20learning%20atmosphere&width=280&height=128&seq=course2&orientation=landscape" 
+                                 alt="دوره برنامه نویسی" 
+                                 class="w-full h-full object-cover object-top">
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-semibold text-gray-800 mb-2">برنامه نویسی پایتون</h3>
+                            <p class="text-sm text-gray-600 mb-2">استاد علی احمدی</p>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center">
+                                    <div class="w-4 h-4 flex items-center justify-center">
+                                        <i class="ri-star-fill text-yellow-400 text-sm"></i>
+                                    </div>
+                                    <span class="text-sm text-gray-600 mr-1">4.9</span>
+                                </div>
+                                <span class="text-primary font-bold">۳۲۰,۰۰۰ تومان</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-sm min-w-[280px] cursor-pointer">
+                        <div class="h-32 overflow-hidden rounded-t-lg">
+                            <img src="https://readdy.ai/api/search-image?query=Digital%20art%20and%20design%20workspace%20with%20graphics%20tablet%20and%20creative%20tools%2C%20modern%20artistic%20environment%2C%20colorful%20design%20materials%2C%20professional%20creative%20setup%2C%20inspiring%20art%20learning%20atmosphere&width=280&height=128&seq=course3&orientation=landscape" 
+                                 alt="دوره طراحی" 
+                                 class="w-full h-full object-cover object-top">
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-semibold text-gray-800 mb-2">طراحی گرافیک حرفه‌ای</h3>
+                            <p class="text-sm text-gray-600 mb-2">استاد سارا موسوی</p>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center">
+                                    <div class="w-4 h-4 flex items-center justify-center">
+                                        <i class="ri-star-fill text-yellow-400 text-sm"></i>
+                                    </div>
+                                    <span class="text-sm text-gray-600 mr-1">4.7</span>
+                                </div>
+                                <span class="text-primary font-bold">۲۸۰,۰۰۰ تومان</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Top Instructors -->
+        <section class="py-6">
+            <div class="px-4 mb-4">
+                <h2 class="text-lg font-bold text-gray-800">اساتید برتر</h2>
+            </div>
+            <div class="overflow-x-auto">
+                <div class="flex gap-4 px-4">
+                    <div class="text-center min-w-[80px] cursor-pointer">
+                        <div class="w-16 h-16 mx-auto mb-2 overflow-hidden rounded-full">
+                            <img src="https://readdy.ai/api/search-image?query=Professional%20male%20teacher%20portrait%2C%20middle-aged%20Persian%20instructor%2C%20friendly%20smile%2C%20professional%20attire%2C%20educational%20background%2C%20clean%20portrait%20photography%2C%20warm%20lighting%2C%20academic%20professional&width=64&height=64&seq=teacher1&orientation=squarish" 
+                                 alt="استاد محمد رضایی" 
+                                 class="w-full h-full object-cover">
+                        </div>
+                        <p class="text-xs font-medium text-gray-800">محمد رضایی</p>
+                        <p class="text-xs text-gray-600">زبان انگلیسی</p>
+                    </div>
+                    <div class="text-center min-w-[80px] cursor-pointer">
+                        <div class="w-16 h-16 mx-auto mb-2 overflow-hidden rounded-full">
+                            <img src="https://readdy.ai/api/search-image?query=Professional%20male%20programmer%20portrait%2C%20young%20Persian%20software%20developer%2C%20friendly%20smile%2C%20casual%20professional%20attire%2C%20tech%20background%2C%20clean%20portrait%20photography%2C%20modern%20lighting%2C%20coding%20expert&width=64&height=64&seq=teacher2&orientation=squarish" 
+                                 alt="استاد علی احمدی" 
+                                 class="w-full h-full object-cover">
+                        </div>
+                        <p class="text-xs font-medium text-gray-800">علی احمدی</p>
+                        <p class="text-xs text-gray-600">برنامه نویسی</p>
+                    </div>
+                    <div class="text-center min-w-[80px] cursor-pointer">
+                        <div class="w-16 h-16 mx-auto mb-2 overflow-hidden rounded-full">
+                            <img src="https://readdy.ai/api/search-image?query=Professional%20female%20designer%20portrait%2C%20young%20Persian%20graphic%20artist%2C%20friendly%20smile%2C%20creative%20professional%20attire%2C%20artistic%20background%2C%20clean%20portrait%20photography%2C%20soft%20lighting%2C%20design%20expert&width=64&height=64&seq=teacher3&orientation=squarish" 
+                                 alt="استاد سارا موسوی" 
+                                 class="w-full h-full object-cover">
+                        </div>
+                        <p class="text-xs font-medium text-gray-800">سارا موسوی</p>
+                        <p class="text-xs text-gray-600">طراحی گرافیک</p>
+                    </div>
+                    <div class="text-center min-w-[80px] cursor-pointer">
+                        <div class="w-16 h-16 mx-auto mb-2 overflow-hidden rounded-full">
+                            <img src="https://readdy.ai/api/search-image?query=Professional%20male%20science%20teacher%20portrait%2C%20middle-aged%20Persian%20scientist%2C%20friendly%20smile%2C%20professional%20lab%20coat%2C%20scientific%20background%2C%20clean%20portrait%20photography%2C%20bright%20lighting%2C%20science%20expert&width=64&height=64&seq=teacher4&orientation=squarish" 
+                                 alt="استاد حسین کریمی" 
+                                 class="w-full h-full object-cover">
+                        </div>
+                        <p class="text-xs font-medium text-gray-800">حسین کریمی</p>
+                        <p class="text-xs text-gray-600">علوم طبیعی</p>
+                    </div>
+                    <div class="text-center min-w-[80px] cursor-pointer">
+                        <div class="w-16 h-16 mx-auto mb-2 overflow-hidden rounded-full">
+                            <img src="https://readdy.ai/api/search-image?query=Professional%20female%20math%20teacher%20portrait%2C%20young%20Persian%20mathematics%20instructor%2C%20friendly%20smile%2C%20professional%20attire%2C%20educational%20background%2C%20clean%20portrait%20photography%2C%20warm%20lighting%2C%20math%20expert&width=64&height=64&seq=teacher5&orientation=squarish" 
+                                 alt="استاد مریم نوری" 
+                                 class="w-full h-full object-cover">
+                        </div>
+                        <p class="text-xs font-medium text-gray-800">مریم نوری</p>
+                        <p class="text-xs text-gray-600">ریاضی</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Statistics -->
+        <section class="px-4 py-6">
+            <div class="bg-white rounded-lg p-6 shadow-sm">
+                <h2 class="text-lg font-bold text-gray-800 mb-6 text-center">آمار و دستاورد</h2>
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="text-center">
+                        <div class="w-12 h-12 mx-auto mb-2 flex items-center justify-center bg-primary bg-opacity-10 rounded-full">
+                            <i class="ri-user-3-line text-primary text-xl"></i>
+                        </div>
+                        <p class="text-2xl font-bold text-gray-800">۱۲,۵۰۰</p>
+                        <p class="text-sm text-gray-600">دانش‌آموز</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-12 h-12 mx-auto mb-2 flex items-center justify-center bg-secondary bg-opacity-10 rounded-full">
+                            <i class="ri-book-open-line text-secondary text-xl"></i>
+                        </div>
+                        <p class="text-2xl font-bold text-gray-800">۲۸۵</p>
+                        <p class="text-sm text-gray-600">دوره آموزشی</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-12 h-12 mx-auto mb-2 flex items-center justify-center bg-yellow-500 bg-opacity-10 rounded-full">
+                            <i class="ri-user-star-line text-yellow-500 text-xl"></i>
+                        </div>
+                        <p class="text-2xl font-bold text-gray-800">۱۲۰</p>
+                        <p class="text-sm text-gray-600">استاد مجرب</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-12 h-12 mx-auto mb-2 flex items-center justify-center bg-purple-500 bg-opacity-10 rounded-full">
+                            <i class="ri-calendar-line text-purple-500 text-xl"></i>
+                        </div>
+                        <p class="text-2xl font-bold text-gray-800">۱۵</p>
+                        <p class="text-sm text-gray-600">سال فعالیت</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- News and Announcements -->
+        <section class="px-4 py-6">
+            <div class="flex items-center justify-between mb-4">
+                <h2 class="text-lg font-bold text-gray-800">اخبار و اطلاعیه‌ها</h2>
+                <button class="text-primary text-sm cursor-pointer">مشاهده همه</button>
+            </div>
+            <div class="space-y-3">
+                <div class="bg-white rounded-lg p-4 shadow-sm cursor-pointer">
+                    <h3 class="font-medium text-gray-800 mb-2">شروع ثبت‌نام دوره‌های پاییز ۱۴۰۳</h3>
+                    <p class="text-sm text-gray-600 mb-2">ثبت‌نام دوره‌های جدید آموزشگاه از ۱۵ مهر ماه آغاز می‌شود.</p>
+                    <span class="text-xs text-gray-500">۱۰ مهر ۱۴۰۳</span>
+                </div>
+                <div class="bg-white rounded-lg p-4 shadow-sm cursor-pointer">
+                    <h3 class="font-medium text-gray-800 mb-2">برگزاری وبینار رایگان طراحی UI/UX</h3>
+                    <p class="text-sm text-gray-600 mb-2">وبینار آموزشی طراحی رابط کاربری روز جمعه برگزار خواهد شد.</p>
+                    <span class="text-xs text-gray-500">۸ مهر ۱۴۰۳</span>
+                </div>
+                <div class="bg-white rounded-lg p-4 shadow-sm cursor-pointer">
+                    <h3 class="font-medium text-gray-800 mb-2">تخفیف ویژه دوره‌های برنامه نویسی</h3>
+                    <p class="text-sm text-gray-600 mb-2">تا پایان ماه جاری ۳۰٪ تخفیف برای دوره‌های برنامه نویسی.</p>
+                    <span class="text-xs text-gray-500">۵ مهر ۱۴۰۳</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-gray-800 text-white px-4 py-8 mt-8">
+            <div class="text-center mb-6">
+                <div class="font-['Pacifico'] text-xl mb-2">logo</div>
+                <p class="text-sm text-gray-300">آموزشگاه آنلاین پیشرو در ارائه آموزش‌های باکیفیت</p>
+            </div>
+            
+            <div class="grid grid-cols-2 gap-6 mb-6">
+                <div>
+                    <h4 class="font-semibold mb-3">اطلاعات تماس</h4>
+                    <div class="space-y-2 text-sm text-gray-300">
+                        <div class="flex items-center">
+                            <div class="w-4 h-4 flex items-center justify-center ml-2">
+                                <i class="ri-phone-line"></i>
+                            </div>
+                            <span>۰۲۱-۸۸۷۷۶۶۵۵</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-4 h-4 flex items-center justify-center ml-2">
+                                <i class="ri-mail-line"></i>
+                            </div>
+                            <span>info@academy.ir</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-4 h-4 flex items-center justify-center ml-2">
+                                <i class="ri-map-pin-line"></i>
+                            </div>
+                            <span>تهران، خیابان ولیعصر</span>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-3">لینک‌های مفید</h4>
+                    <div class="space-y-2 text-sm text-gray-300">
+                        <p class="cursor-pointer hover:text-white">درباره ما</p>
+                        <p class="cursor-pointer hover:text-white">قوانین و مقررات</p>
+                        <p class="cursor-pointer hover:text-white">حریم خصوصی</p>
+                        <p class="cursor-pointer hover:text-white">پشتیبانی</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="flex justify-center space-x-4 mb-4">
+                <div class="w-8 h-8 flex items-center justify-center bg-gray-700 rounded-full cursor-pointer">
+                    <i class="ri-instagram-line"></i>
+                </div>
+                <div class="w-8 h-8 flex items-center justify-center bg-gray-700 rounded-full cursor-pointer">
+                    <i class="ri-telegram-line"></i>
+                </div>
+                <div class="w-8 h-8 flex items-center justify-center bg-gray-700 rounded-full cursor-pointer">
+                    <i class="ri-youtube-line"></i>
+                </div>
+                <div class="w-8 h-8 flex items-center justify-center bg-gray-700 rounded-full cursor-pointer">
+                    <i class="ri-linkedin-line"></i>
+                </div>
+            </div>
+            
+            <div class="text-center text-xs text-gray-400 border-t border-gray-700 pt-4">
+                <p>© ۱۴۰۳ آموزشگاه آنلاین. تمامی حقوق محفوظ است.</p>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav class="fixed bottom-0 w-full bg-white border-t border-gray-200 z-50">
+        <div class="grid grid-cols-5 h-16">
+            <button class="flex flex-col items-center justify-center cursor-pointer text-primary">
+                <div class="w-6 h-6 flex items-center justify-center">
+                    <i class="ri-home-line text-lg"></i>
+                </div>
+                <span class="text-xs mt-1">خانه</span>
+            </button>
+            <button class="flex flex-col items-center justify-center cursor-pointer text-gray-500">
+                <div class="w-6 h-6 flex items-center justify-center">
+                    <i class="ri-book-open-line text-lg"></i>
+                </div>
+                <span class="text-xs mt-1">دوره‌ها</span>
+            </button>
+            <button class="flex flex-col items-center justify-center cursor-pointer text-gray-500">
+                <div class="w-6 h-6 flex items-center justify-center">
+                    <i class="ri-user-line text-lg"></i>
+                </div>
+                <span class="text-xs mt-1">پروفیل من</span>
+            </button>
+            <button class="flex flex-col items-center justify-center cursor-pointer text-gray-500">
+                <div class="w-6 h-6 flex items-center justify-center">
+                    <i class="ri-heart-line text-lg"></i>
+                </div>
+                <span class="text-xs mt-1">علاقه‌مندی‌ها</span>
+            </button>
+            <button class="flex flex-col items-center justify-center cursor-pointer text-gray-500">
+                <div class="w-6 h-6 flex items-center justify-center">
+                    <i class="ri-phone-line text-lg"></i>
+                </div>
+                <span class="text-xs mt-1">تماس</span>
+            </button>
+        </div>
+    </nav>
+
+    <script id="menu-toggle">
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuButton = document.querySelector('header .ri-menu-line').parentElement;
+            
+            menuButton.addEventListener('click', function() {
+                alert('منوی کناری باز می‌شود');
+            });
+        });
+    </script>
+
+    <script id="navigation-handler">
+        document.addEventListener('DOMContentLoaded', function() {
+            const navButtons = document.querySelectorAll('nav button');
+            
+            navButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    navButtons.forEach(btn => {
+                        btn.classList.remove('text-primary');
+                        btn.classList.add('text-gray-500');
+                    });
+                    
+                    this.classList.remove('text-gray-500');
+                    this.classList.add('text-primary');
+                });
+            });
+        });
+    </script>
+
+    <script id="course-interactions">
+        document.addEventListener('DOMContentLoaded', function() {
+            const courseCards = document.querySelectorAll('.bg-white.rounded-lg.shadow-sm.min-w-\\[280px\\]');
+            const categoryCards = document.querySelectorAll('.grid.grid-cols-2.gap-4 > div');
+            
+            courseCards.forEach(card => {
+                card.addEventListener('click', function() {
+                    const title = this.querySelector('h3').textContent;
+                    console.log('دوره انتخاب شده:', title);
+                });
+            });
+            
+            categoryCards.forEach(card => {
+                card.addEventListener('click', function() {
+                    const category = this.querySelector('p').textContent;
+                    console.log('دسته‌بندی انتخاب شده:', category);
+                });
+            });
+        });
+    </script>
+
+    <script id="instructor-interactions">
+        document.addEventListener('DOMContentLoaded', function() {
+            const instructorCards = document.querySelectorAll('.text-center.min-w-\\[80px\\]');
+            
+            instructorCards.forEach(card => {
+                card.addEventListener('click', function() {
+                    const name = this.querySelector('.text-xs.font-medium').textContent;
+                    console.log('استاد انتخاب شده:', name);
+                });
+            });
+        });
+    </script>
+
+    <script id="news-interactions">
+        document.addEventListener('DOMContentLoaded', function() {
+            const newsCards = document.querySelectorAll('.space-y-3 > div');
+            const viewAllButton = document.querySelector('.text-primary.text-sm');
+            
+            newsCards.forEach(card => {
+                card.addEventListener('click', function() {
+                    const title = this.querySelector('h3').textContent;
+                    console.log('خبر انتخاب شده:', title);
+                });
+            });
+            
+            if (viewAllButton) {
+                viewAllButton.addEventListener('click', function() {
+                    console.log('مشاهده همه اخبار');
+                });
+            }
+        });
+    </script>
+
+    <script id="registration-button">
+        document.addEventListener('DOMContentLoaded', function() {
+            const registerButton = document.querySelector('.bg-secondary');
+            
+            if (registerButton) {
+                registerButton.addEventListener('click', function() {
+                    console.log('فرم ثبت‌نام باز می‌شود');
+                });
+            }
+        });
+    </script>
+</body>
+</html>
